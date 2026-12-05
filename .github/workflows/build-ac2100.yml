@@ -1,6 +1,7 @@
 name: 编译红米AC2100精简PassWall版
-
 on:
+  push:
+    branches: [ openwrt-24.10 ]
   workflow_dispatch:
 
 jobs:
